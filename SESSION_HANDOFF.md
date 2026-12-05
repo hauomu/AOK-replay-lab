@@ -2,7 +2,7 @@
 
 History, newest first. About 10 entries; older ones move to `SESSION_HANDOFF_ARCHIVE.md`.
 
-> Last verified: 2026-11-10 by Claude Opus 5.5.
+> Last verified: 2026-12-06 by Claude Opus 5.5.
 
 ## 2026-12-06 (SGT) — Claude Code session: SC2 build 98745
 

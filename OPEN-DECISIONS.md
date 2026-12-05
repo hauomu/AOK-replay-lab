@@ -38,8 +38,7 @@ choosing to work on one item first does not close the others. Closed items move 
 9. **7 map versions still missing from the cost tables** (not in the local Battle.net cache); they use the
    newest known prices of the same map, which can be far off after a patch (35% high for the 98745-era
    Age of Knights). Options: get the map files, or label fallback-priced iron more prominently.
-
-11. **Spending shortfall in some build-98745 games.** With the new exact price tables, priced gold/wood vs
+10. **Spending shortfall in some build-98745 games.** With the new exact price tables, priced gold/wood vs
     the replay's recorded spending has median 0.92 / 0.91 over 8 new-patch games (older versions: 1.00),
     with an uneven per-player spread (0.57-1.38) in games 157, 159 and 160. Not missing prices (every
     unit/research is in the table) and not the new script-spawned House2-5 tiers (pricing them overshoots,
@@ -49,6 +48,6 @@ choosing to work on one item first does not close the others. Closed items move 
 
 ## Requests to TwoDie (map side)
 
-10. **Requests A1-A5** in `outputs/aok_remaining_work_and_twodie_requests.md` (iron visible in replays,
+11. **Requests A1-A5** in `outputs/aok_remaining_work_and_twodie_requests.md` (iron visible in replays,
     real victory/defeat, trade markers, version marker). Reply draft about Terrazine:
     `outputs/twodie_reply_2026-11-19.md` (user to paste).
