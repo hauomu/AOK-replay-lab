@@ -1,6 +1,6 @@
 FROM python:3.11-slim
 
-ARG S2PROTOCOL_REF=3b40c5ef01834096b4305172ef5485ec00133dcc
+ARG S2PROTOCOL_REF=45b18b873be0e1c7b5a1b72578f7cabdac0f0dbd
 ARG VCS_REF=unknown
 
 LABEL org.opencontainers.image.source="https://github.com/hauomu/AOK-replay-lab" \

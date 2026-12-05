@@ -116,6 +116,21 @@
    "table": "d5a1c539d58f",
    "title": "AoK Legacy"
   },
+  "59aa1a96f1fdf2960f682f0e7b9c736b28510df091ac110a80b8e33d82b0494f": {
+   "last_played": "2026-11-19",
+   "table": "2ac3491ee8f6",
+   "title": "AoK Legacy"
+  },
+  "60e26f8c8ff2f9c71d29fa71ec2564bf32397ae5c4dd70025c1f42cd030d81b2": {
+   "last_played": "2026-12-05",
+   "table": "0a0af2f76922",
+   "title": "Age of Knights"
+  },
+  "62ff6b4a8d58f15174d979df02fc82cdd40f9052546cdb57a0debb0c7743a61c": {
+   "last_played": "2026-11-23",
+   "table": "c9632bc43744",
+   "title": "AoK Legacy"
+  },
   "69303037da73fd6d34116129202c9f33868867d32a1c6e1d6dddc4115aaee146": {
    "last_played": "2020-04-03",
    "table": "a2785606f06f",
@@ -125,6 +140,11 @@
    "last_played": "2026-07-04",
    "table": "0bd7d3de2d88",
    "title": "Age of Knights"
+  },
+  "6df15599714c01338ef90e73b655aab8d9b75a5034dc2a4b92c64de02b3fb61e": {
+   "last_played": "2026-12-04",
+   "table": "0a0af2f76922",
+   "title": "AoK Legacy"
   },
   "7246220dcc3f4edcc4cc0179ba54ed210c9414027fe664aecc2d803cd564a41d": {
    "last_played": "2026-10-12",
@@ -236,6 +256,11 @@
    "table": "8a8ab90ce8c3",
    "title": "Age of Knights"
   },
+  "b08d86519e8205c9661172b608d1a4845754a862d41884aefc8f03d48cd4c380": {
+   "last_played": "2026-11-11",
+   "table": "fd19420a1abc",
+   "title": "AoK Legacy"
+  },
   "b0e2eef8866bcf1bf386792d37affdde3d47ae99b2953db03bfc6725e803552a": {
    "last_played": "2026-05-15",
    "table": "f85443073439",
@@ -269,6 +294,11 @@
   "c54e8cffc208d15589dd9f9cea75746deb0e4e9d1452f1fac328e9936d3171dc": {
    "last_played": "2026-05-22",
    "table": "950647c114d3",
+   "title": "Age of Knights"
+  },
+  "c5851b33a055c9666fef4e2c656010ff0f43c4068816fe1aa5c275a84f148695": {
+   "last_played": "2026-12-04",
+   "table": "0a0af2f76922",
    "title": "Age of Knights"
   },
   "cd0b8ba22247e34d3445b68ba7a0141a29e9276b77e1e35dc8916b316db150c7": {
@@ -1733,6 +1763,685 @@
     },
     "odHorseman": {
      "gold": 100,
+     "iron": 20
+    }
+   }
+  },
+  "0a0af2f76922": {
+   "categories": {
+    "AIBuilding3x3Footprint": "Technology",
+    "AIBuilding3x3Footprint2": "Technology",
+    "AIBuilding3x3Footprint22": "Technology",
+    "AIHouseFootprint": "Economy",
+    "AIHouseFootprint2": "Economy",
+    "Archer": "Army",
+    "ArcheryRange": "Technology",
+    "Ballista": "Army",
+    "BarracksAoK": "Technology",
+    "BatteringRam": "Army",
+    "Blacksmith": "Technology",
+    "BombardCannon": "Army",
+    "BombardTower": "Technology",
+    "BridgePlatformConstruction": "Army",
+    "Castle": "Technology",
+    "Catapult": "Army",
+    "Crossbowman": "Army",
+    "Farm": "Economy",
+    "FletchersWorkshop": "Technology",
+    "GateClosedHorizontal": "Technology",
+    "GateClosedVertical": "Technology",
+    "GuardTower": "Technology",
+    "Halberdier": "Army",
+    "HandCannoneer": "Army",
+    "Horseman": "Army",
+    "House1": "Economy",
+    "House2": "Economy",
+    "House3": "Economy",
+    "House4": "Economy",
+    "House5": "Economy",
+    "Knight": "Army",
+    "Longswordsman": "Army",
+    "Maceman": "Army",
+    "Market": "Technology",
+    "Militia": "Army",
+    "MountedArcher": "Army",
+    "MountedScout": "Army",
+    "Outpost": "Technology",
+    "Peasant": "Economy",
+    "Peasant2": "Economy",
+    "Peasant3": "Economy",
+    "PeasantTest": "Economy",
+    "Pikeman": "Army",
+    "SCVTest": "Economy",
+    "SiegeWorkshop": "Technology",
+    "Skirmisher": "Army",
+    "SpawningPoolZombie": "Technology",
+    "Spearman": "Army",
+    "Stable": "Technology",
+    "StartingScout": "Army",
+    "Storage": "Technology",
+    "Swordsman": "Army",
+    "TownHall": "Technology",
+    "TrebutchetMobile": "Army",
+    "TrebutchetSieged": "Army",
+    "TwoHandedSwordsman": "Army",
+    "Wall1x1": "Economy",
+    "WallHorizontal": "Technology",
+    "WallVertical": "Technology",
+    "WallWalkable": "Economy",
+    "WatchTower": "Technology"
+   },
+   "research": {
+    "AgeIIDarkAge": {
+     "gold": 400
+    },
+    "AgeIIIFeudalAge2": {
+     "iron": 250,
+     "wood": 250
+    },
+    "AgeIVCastleAge": {
+     "gold": 600,
+     "iron": 600,
+     "wood": 600
+    },
+    "AgeVImperialAge": {
+     "gold": 1200,
+     "iron": 1200,
+     "wood": 1200
+    },
+    "BarbedArrows": {
+     "food": 100,
+     "gold": 600,
+     "iron": 200
+    },
+    "BuildingFoundation": {
+     "gold": 300,
+     "iron": 100
+    },
+    "Chainmail": {
+     "food": 100,
+     "gold": 300
+    },
+    "ConscriptionUpgrade": {
+     "gold": 400,
+     "iron": 200
+    },
+    "Crossbows": {
+     "food": 50,
+     "gold": 200,
+     "iron": 50
+    },
+    "FarmingIncrease1": {
+     "gold": 250,
+     "iron": 100
+    },
+    "FarmingIncrease2": {
+     "gold": 500,
+     "iron": 300
+    },
+    "FarmingIncrease3": {
+     "gold": 750,
+     "iron": 500
+    },
+    "FarmingIncrease4": {
+     "gold": 1000,
+     "iron": 750
+    },
+    "Forging": {
+     "food": 75,
+     "gold": 200
+    },
+    "Fortifications1": {
+     "gold": 200,
+     "wood": 125
+    },
+    "Fortifications2": {
+     "gold": 300,
+     "wood": 250
+    },
+    "HorseRiding": {
+     "gold": 400
+    },
+    "HorsemanHunt": {
+     "gold": 250,
+     "iron": 100
+    },
+    "ImprovedGathering2": {
+     "food": 200,
+     "gold": 600,
+     "iron": 400
+    },
+    "ImprovedGatheringGold1": {
+     "gold": 25,
+     "wood": 25
+    },
+    "ImprovedGatheringGold2": {
+     "gold": 50,
+     "wood": 50
+    },
+    "ImprovedGatheringGold3": {
+     "gold": 100,
+     "wood": 100
+    },
+    "ImprovedGatheringIron1": {
+     "gold": 100,
+     "wood": 50
+    },
+    "ImprovedGatheringIron2": {
+     "gold": 150,
+     "wood": 50
+    },
+    "ImprovedGatheringIron3": {
+     "gold": 200,
+     "wood": 150
+    },
+    "ImprovedGatheringWood1": {
+     "gold": 100,
+     "wood": 50
+    },
+    "ImprovedGatheringWood2": {
+     "gold": 150,
+     "wood": 75
+    },
+    "ImprovedGatheringWood3": {
+     "gold": 200,
+     "wood": 150
+    },
+    "ImprovedTools": {
+     "gold": 300,
+     "iron": 100
+    },
+    "IronCasting": {
+     "food": 150,
+     "gold": 350
+    },
+    "IrontopArrows": {
+     "food": 50,
+     "gold": 300,
+     "iron": 100
+    },
+    "LandHandling": {
+     "gold": 150,
+     "iron": 50
+    },
+    "Longbows": {
+     "gold": 150,
+     "iron": 50
+    },
+    "Longswords": {
+     "food": 50,
+     "gold": 300
+    },
+    "MeleeArmorIncrease1": {
+     "gold": 150,
+     "iron": 75
+    },
+    "MeleeArmorIncrease2": {
+     "gold": 250,
+     "iron": 175
+    },
+    "MeleeArmorIncrease3": {
+     "gold": 700,
+     "iron": 275
+    },
+    "MeleeDamageIncrease1": {
+     "food": 250,
+     "gold": 450
+    },
+    "MeleeDamageIncrease2": {
+     "gold": 300,
+     "iron": 200
+    },
+    "MeleeDamageIncrease3": {
+     "gold": 900,
+     "iron": 300
+    },
+    "Platemail": {
+     "food": 200,
+     "gold": 500
+    },
+    "RangerArmorIncrease": {
+     "gold": 300,
+     "wood": 50
+    },
+    "RangerArmorIncrease2": {
+     "gold": 200,
+     "iron": 125
+    },
+    "RangerArmorIncrease3": {
+     "gold": 600,
+     "iron": 175
+    },
+    "RangerDamageIncrease1": {
+     "gold": 200,
+     "iron": 50
+    },
+    "RangerDamageIncrease2": {
+     "gold": 250,
+     "iron": 175
+    },
+    "RangerDamageIncrease3": {
+     "gold": 900,
+     "iron": 250
+    },
+    "ScaleMail": {
+     "food": 50,
+     "gold": 200
+    },
+    "TaxCollection1": {
+     "iron": 175,
+     "wood": 175
+    },
+    "TaxCollection2": {
+     "iron": 225,
+     "wood": 225
+    },
+    "TaxCollection3": {
+     "iron": 250,
+     "wood": 250
+    },
+    "TaxCollection4": {
+     "iron": 400,
+     "wood": 400
+    },
+    "TownFortifications1": {
+     "food": 50,
+     "gold": 250
+    },
+    "UnlockBallistas": {
+     "gold": 100,
+     "iron": 100,
+     "wood": 100
+    },
+    "UnlockBombardCannons": {
+     "gold": 700,
+     "iron": 200,
+     "wood": 200
+    },
+    "UnlockHandCannoneer": {
+     "gold": 150,
+     "iron": 100,
+     "wood": 100
+    },
+    "UpgradeArchers": {
+     "gold": 125,
+     "iron": 50
+    },
+    "UpgradeArcherstoArbalests": {
+     "gold": 350,
+     "iron": 250
+    },
+    "UpgradeArcherstoXbows": {
+     "gold": 300,
+     "iron": 250
+    },
+    "UpgradeBallistas": {
+     "gold": 200,
+     "wood": 350
+    },
+    "UpgradeBatteringRam01": {
+     "iron": 75,
+     "wood": 75
+    },
+    "UpgradeBatteringRam02": {
+     "iron": 125,
+     "wood": 125
+    },
+    "UpgradeBuildingCastle": {
+     "gold": 550,
+     "wood": 250
+    },
+    "UpgradeChemistry": {
+     "gold": 750,
+     "iron": 550
+    },
+    "UpgradeKnightsto02": {
+     "gold": 800,
+     "iron": 150
+    },
+    "UpgradeKnightstoCavaliers": {
+     "gold": 500,
+     "iron": 100
+    },
+    "UpgradeMilitia1": {
+     "iron": 100,
+     "wood": 50
+    },
+    "UpgradeMilitia2": {
+     "iron": 150,
+     "wood": 75
+    },
+    "UpgradeMilitia3": {
+     "iron": 250,
+     "wood": 125
+    },
+    "UpgradeMountedArcher01toCavArcher": {
+     "gold": 250,
+     "iron": 175
+    },
+    "UpgradeMountedArcher02toCavArcher": {
+     "gold": 400,
+     "iron": 150
+    },
+    "UpgradeMountedArcherRNGdmg": {
+     "gold": 100,
+     "iron": 125
+    },
+    "UpgradeMountedScout01toLightCav": {
+     "iron": 75,
+     "wood": 100
+    },
+    "UpgradeMountedScout02toLightCav": {
+     "iron": 150,
+     "wood": 150
+    },
+    "UpgradeSkirmishers1": {
+     "gold": 100,
+     "wood": 25
+    },
+    "UpgradeSkirmishers12": {
+     "iron": 75,
+     "wood": 150
+    },
+    "UpgradeSkirmishers122": {
+     "iron": 125,
+     "wood": 275
+    },
+    "UpgradeSpearman1": {
+     "gold": 50,
+     "wood": 25
+    },
+    "UpgradeSpearman2": {
+     "iron": 50,
+     "wood": 100
+    },
+    "UpgradeSpearman3": {
+     "iron": 200,
+     "wood": 200
+    },
+    "UpgradeSwordsman1": {
+     "gold": 550,
+     "iron": 50
+    },
+    "UpgradeSwordsman2": {
+     "gold": 1000,
+     "iron": 100
+    },
+    "UpgradeSwordsmanArmor": {
+     "gold": 50,
+     "iron": 125
+    },
+    "UpgradeUSpeedSiege": {
+     "gold": 200,
+     "iron": 150
+    },
+    "UpgradeUnitsSpeed1": {
+     "gold": 100,
+     "iron": 50
+    },
+    "UpgradeUnitsSpeed2": {
+     "gold": 175,
+     "iron": 75
+    },
+    "WorkereHP": {
+     "iron": 100
+    },
+    "binocularvision": {
+     "gold": 125
+    }
+   },
+   "units": {
+    "AIBuilding3x3Footprint": {
+     "wood": 50
+    },
+    "AIBuilding3x3Footprint2": {
+     "wood": 50
+    },
+    "AIBuilding3x3Footprint22": {
+     "wood": 50
+    },
+    "AIHouseFootprint": {
+     "wood": 50
+    },
+    "AIHouseFootprint2": {
+     "wood": 50
+    },
+    "Archer": {
+     "gold": 30,
+     "wood": 40
+    },
+    "ArcheryRange": {
+     "wood": 150
+    },
+    "Ballista": {
+     "gold": 50,
+     "iron": 75,
+     "wood": 75
+    },
+    "BarracksAoK": {
+     "wood": 150
+    },
+    "BatteringRam": {
+     "wood": 100
+    },
+    "Blacksmith": {
+     "iron": 200,
+     "wood": 100
+    },
+    "BombardCannon": {
+     "iron": 100,
+     "wood": 150
+    },
+    "BombardTower": {
+     "iron": 50,
+     "wood": 100
+    },
+    "BridgePlatformConstruction": {
+     "iron": 150,
+     "wood": 100
+    },
+    "Castle": {
+     "gold": 300,
+     "iron": 300,
+     "wood": 300
+    },
+    "Catapult": {
+     "gold": 75,
+     "wood": 75
+    },
+    "Crossbowman": {
+     "gold": 40,
+     "iron": 10,
+     "wood": 30
+    },
+    "Farm": {
+     "wood": 50
+    },
+    "FletchersWorkshop": {
+     "gold": 100,
+     "iron": 100,
+     "wood": 100
+    },
+    "GateClosedHorizontal": {
+     "iron": 40,
+     "wood": 40
+    },
+    "GateClosedVertical": {
+     "iron": 40,
+     "wood": 40
+    },
+    "GateOpenHorizontal": {
+     "iron": 40,
+     "wood": 40
+    },
+    "GateOpenVert": {
+     "iron": 40,
+     "wood": 40
+    },
+    "GuardTower": {
+     "iron": 50,
+     "wood": 100
+    },
+    "Halberdier": {
+     "gold": 50,
+     "iron": 5,
+     "wood": 5
+    },
+    "HandCannoneer": {
+     "iron": 50,
+     "wood": 50
+    },
+    "Horseman": {
+     "gold": 100,
+     "iron": 20
+    },
+    "House1": {
+     "wood": 100
+    },
+    "House2": {
+     "wood": 100
+    },
+    "House3": {
+     "wood": 100
+    },
+    "House4": {
+     "wood": 100
+    },
+    "House5": {
+     "wood": 100
+    },
+    "Knight": {
+     "gold": 50,
+     "iron": 60
+    },
+    "Longswordsman": {
+     "gold": 50,
+     "iron": 40
+    },
+    "Maceman": {
+     "gold": 50
+    },
+    "MangonelTower": {
+     "gold": 450,
+     "iron": 50,
+     "wood": 50
+    },
+    "Market": {
+     "gold": 200,
+     "wood": 200
+    },
+    "Militia": {
+     "gold": 60
+    },
+    "MountedArcher": {
+     "gold": 50,
+     "wood": 50
+    },
+    "MountedScout": {
+     "gold": 60,
+     "wood": 20
+    },
+    "Outpost": {
+     "gold": 300,
+     "wood": 50
+    },
+    "Peasant": {
+     "gold": 50
+    },
+    "Peasant2": {
+     "gold": 75
+    },
+    "Peasant3": {
+     "gold": 100
+    },
+    "PeasantTest": {
+     "gold": 50
+    },
+    "Pikeman": {
+     "gold": 50,
+     "wood": 10
+    },
+    "River1x1BlockPlatformBridge": {
+     "iron": 200,
+     "wood": 100
+    },
+    "SCVTest": {
+     "gold": 50
+    },
+    "SettlersConvoy": {
+     "gold": 100
+    },
+    "SiegeTowerMobile": {
+     "gold": 50,
+     "iron": 10,
+     "wood": 60
+    },
+    "SiegeTowerSiege": {
+     "gold": 50,
+     "iron": 10,
+     "wood": 60
+    },
+    "SiegeWorkshop": {
+     "iron": 50,
+     "wood": 150
+    },
+    "Skirmisher": {
+     "gold": 60
+    },
+    "SpawningPoolZombie": {
+     "gold": 250
+    },
+    "Spearman": {
+     "wood": 40
+    },
+    "Stable": {
+     "iron": 50,
+     "wood": 150
+    },
+    "StartingScout": {
+     "gold": 100,
+     "iron": 10
+    },
+    "Storage": {
+     "wood": 200
+    },
+    "Swordsman": {
+     "gold": 50,
+     "iron": 30
+    },
+    "TownHall": {
+     "iron": 300,
+     "wood": 300
+    },
+    "TrebutchetMobile": {
+     "gold": 100,
+     "wood": 200
+    },
+    "TrebutchetSieged": {
+     "gold": 100,
+     "wood": 200
+    },
+    "TwoHandedSwordsman": {
+     "gold": 50,
+     "iron": 40
+    },
+    "Wall1x1": {
+     "gold": 5,
+     "wood": 2
+    },
+    "WallHorizontal": {
+     "iron": 10,
+     "wood": 10
+    },
+    "WallVertical": {
+     "iron": 10,
+     "wood": 10
+    },
+    "WallWalkable": {
+     "gold": 5,
+     "wood": 2
+    },
+    "WatchTower": {
      "iron": 20
     }
    }
@@ -7939,6 +8648,668 @@
     },
     "odHorseman": {
      "gold": 100,
+     "iron": 20
+    }
+   }
+  },
+  "2ac3491ee8f6": {
+   "categories": {
+    "AIBuilding3x3Footprint": "Technology",
+    "AIBuilding3x3Footprint2": "Technology",
+    "AIBuilding3x3Footprint22": "Technology",
+    "AIHouseFootprint": "Economy",
+    "AIHouseFootprint2": "Economy",
+    "Archer": "Army",
+    "ArcheryRange": "Technology",
+    "Ballista": "Army",
+    "BarracksAoK": "Technology",
+    "BatteringRam": "Army",
+    "Blacksmith": "Technology",
+    "BombardCannon": "Army",
+    "BridgePlatformConstruction": "Army",
+    "Castle": "Technology",
+    "Catapult": "Army",
+    "Crossbowman": "Army",
+    "Farm": "Economy",
+    "FletchersWorkshop": "Technology",
+    "GateClosedHorizontal": "Technology",
+    "GateClosedVertical": "Technology",
+    "GuardTower": "Technology",
+    "Halberdier": "Army",
+    "HandCannoneer": "Army",
+    "Horseman": "Army",
+    "House1": "Economy",
+    "House2": "Economy",
+    "House3": "Economy",
+    "House4": "Economy",
+    "House5": "Economy",
+    "Knight": "Army",
+    "Longswordsman": "Army",
+    "Maceman": "Army",
+    "Market": "Technology",
+    "Militia": "Army",
+    "MountedArcher": "Army",
+    "MountedScout": "Army",
+    "Outpost": "Technology",
+    "Peasant": "Economy",
+    "Peasant2": "Economy",
+    "Peasant3": "Economy",
+    "PeasantTest": "Economy",
+    "Pikeman": "Army",
+    "SCVTest": "Economy",
+    "SiegeWorkshop": "Technology",
+    "Skirmisher": "Army",
+    "SpawningPoolZombie": "Technology",
+    "Spearman": "Army",
+    "Stable": "Technology",
+    "StartingScout": "Army",
+    "Storage": "Technology",
+    "Swordsman": "Army",
+    "TownHall": "Technology",
+    "TrebutchetMobile": "Army",
+    "TrebutchetSieged": "Army",
+    "TwoHandedSwordsman": "Army",
+    "Wall1x1": "Economy",
+    "WallHorizontal": "Technology",
+    "WallVertical": "Technology",
+    "WallWalkable": "Economy",
+    "WatchTower": "Technology"
+   },
+   "research": {
+    "AgeIIDarkAge": {
+     "gold": 400
+    },
+    "AgeIIIFeudalAge2": {
+     "iron": 250,
+     "wood": 250
+    },
+    "AgeIVCastleAge": {
+     "gold": 600,
+     "iron": 600,
+     "wood": 600
+    },
+    "AgeVImperialAge": {
+     "gold": 1000,
+     "iron": 1000,
+     "wood": 1000
+    },
+    "BarbedArrows": {
+     "food": 100,
+     "gold": 600,
+     "iron": 200
+    },
+    "BuildingFoundation": {
+     "gold": 300,
+     "iron": 100
+    },
+    "Chainmail": {
+     "food": 100,
+     "gold": 300
+    },
+    "ConscriptionUpgrade": {
+     "gold": 400,
+     "iron": 150
+    },
+    "Crossbows": {
+     "food": 50,
+     "gold": 200,
+     "iron": 50
+    },
+    "FarmingIncrease1": {
+     "gold": 250,
+     "iron": 100
+    },
+    "FarmingIncrease2": {
+     "gold": 500,
+     "iron": 300
+    },
+    "FarmingIncrease3": {
+     "gold": 750,
+     "iron": 500
+    },
+    "FarmingIncrease4": {
+     "gold": 1000,
+     "iron": 750
+    },
+    "Forging": {
+     "food": 75,
+     "gold": 200
+    },
+    "Fortifications1": {
+     "gold": 150,
+     "wood": 100
+    },
+    "Fortifications2": {
+     "gold": 300,
+     "wood": 200
+    },
+    "HorseRiding": {
+     "gold": 400
+    },
+    "HorsemanHunt": {
+     "gold": 250,
+     "iron": 100
+    },
+    "ImprovedGathering2": {
+     "food": 200,
+     "gold": 600,
+     "iron": 400
+    },
+    "ImprovedGatheringGold1": {
+     "gold": 100,
+     "wood": 50
+    },
+    "ImprovedGatheringGold2": {
+     "gold": 150,
+     "wood": 50
+    },
+    "ImprovedGatheringGold3": {
+     "gold": 200,
+     "wood": 125
+    },
+    "ImprovedGatheringIron1": {
+     "gold": 100,
+     "wood": 50
+    },
+    "ImprovedGatheringIron2": {
+     "gold": 150,
+     "wood": 50
+    },
+    "ImprovedGatheringIron3": {
+     "gold": 200,
+     "wood": 150
+    },
+    "ImprovedGatheringWood1": {
+     "gold": 75,
+     "wood": 50
+    },
+    "ImprovedGatheringWood2": {
+     "gold": 150,
+     "wood": 50
+    },
+    "ImprovedGatheringWood3": {
+     "gold": 200,
+     "wood": 150
+    },
+    "ImprovedTools": {
+     "gold": 300,
+     "iron": 100
+    },
+    "IronCasting": {
+     "food": 150,
+     "gold": 350
+    },
+    "IrontopArrows": {
+     "food": 50,
+     "gold": 300,
+     "iron": 100
+    },
+    "LandHandling": {
+     "gold": 150,
+     "iron": 50
+    },
+    "Longbows": {
+     "gold": 150,
+     "iron": 50
+    },
+    "Longswords": {
+     "food": 50,
+     "gold": 300
+    },
+    "MeleeArmorIncrease1": {
+     "gold": 150,
+     "iron": 75
+    },
+    "MeleeArmorIncrease2": {
+     "gold": 250,
+     "iron": 175
+    },
+    "MeleeArmorIncrease3": {
+     "gold": 700,
+     "iron": 275
+    },
+    "MeleeDamageIncrease1": {
+     "food": 250,
+     "gold": 450
+    },
+    "MeleeDamageIncrease2": {
+     "gold": 300,
+     "iron": 200
+    },
+    "MeleeDamageIncrease3": {
+     "gold": 900,
+     "iron": 300
+    },
+    "Platemail": {
+     "food": 200,
+     "gold": 500
+    },
+    "RangerArmorIncrease": {
+     "gold": 300,
+     "wood": 50
+    },
+    "RangerArmorIncrease2": {
+     "gold": 200,
+     "iron": 100
+    },
+    "RangerArmorIncrease3": {
+     "gold": 600,
+     "iron": 175
+    },
+    "RangerDamageIncrease1": {
+     "gold": 200,
+     "iron": 50
+    },
+    "RangerDamageIncrease2": {
+     "gold": 250,
+     "iron": 150
+    },
+    "RangerDamageIncrease3": {
+     "gold": 900,
+     "iron": 250
+    },
+    "ScaleMail": {
+     "food": 50,
+     "gold": 200
+    },
+    "TaxCollection1": {
+     "gold": 400,
+     "wood": 150
+    },
+    "TaxCollection2": {
+     "gold": 400,
+     "wood": 25
+    },
+    "TaxCollection3": {
+     "gold": 450,
+     "wood": 150
+    },
+    "TaxCollection4": {
+     "gold": 1200,
+     "wood": 300
+    },
+    "TownFortifications1": {
+     "food": 50,
+     "gold": 250
+    },
+    "UnlockBallistas": {
+     "gold": 100,
+     "iron": 100,
+     "wood": 100
+    },
+    "UnlockBombardCannons": {
+     "gold": 700,
+     "iron": 200,
+     "wood": 200
+    },
+    "UnlockHandCannoneer": {
+     "gold": 150,
+     "iron": 100,
+     "wood": 100
+    },
+    "UpgradeArchers": {
+     "gold": 125,
+     "wood": 25
+    },
+    "UpgradeArcherstoArbalests": {
+     "gold": 800,
+     "wood": 250
+    },
+    "UpgradeArcherstoXbows": {
+     "gold": 400,
+     "wood": 100
+    },
+    "UpgradeBatteringRam01": {
+     "gold": 50,
+     "iron": 50,
+     "wood": 50
+    },
+    "UpgradeBatteringRam02": {
+     "gold": 100,
+     "iron": 50,
+     "wood": 100
+    },
+    "UpgradeBuildingCastle": {
+     "gold": 700,
+     "wood": 300
+    },
+    "UpgradeKnightsto02": {
+     "gold": 700,
+     "iron": 200
+    },
+    "UpgradeKnightstoCavaliers": {
+     "gold": 300,
+     "iron": 200
+    },
+    "UpgradeMilitia1": {
+     "gold": 75,
+     "iron": 25
+    },
+    "UpgradeMilitia2": {
+     "gold": 125,
+     "iron": 50
+    },
+    "UpgradeMilitia3": {
+     "gold": 350,
+     "iron": 150
+    },
+    "UpgradeMountedArcher01toCavArcher": {
+     "gold": 400,
+     "wood": 100
+    },
+    "UpgradeMountedArcher02toCavArcher": {
+     "gold": 500,
+     "wood": 150
+    },
+    "UpgradeMountedArcherRNGdmg": {
+     "gold": 125,
+     "wood": 50
+    },
+    "UpgradeMountedScout01toLightCav": {
+     "gold": 100,
+     "iron": 25
+    },
+    "UpgradeMountedScout02toLightCav": {
+     "gold": 250,
+     "iron": 100
+    },
+    "UpgradeSkirmishers1": {
+     "gold": 100,
+     "wood": 25
+    },
+    "UpgradeSkirmishers12": {
+     "gold": 150,
+     "wood": 75
+    },
+    "UpgradeSkirmishers122": {
+     "gold": 350,
+     "wood": 100
+    },
+    "UpgradeSpearman1": {
+     "gold": 50,
+     "wood": 25
+    },
+    "UpgradeSpearman2": {
+     "gold": 100,
+     "wood": 50
+    },
+    "UpgradeSpearman3": {
+     "gold": 200,
+     "wood": 150
+    },
+    "UpgradeSwordsman1": {
+     "gold": 450,
+     "iron": 100
+    },
+    "UpgradeSwordsman2": {
+     "gold": 1000,
+     "iron": 150
+    },
+    "UpgradeUnitsSpeed1": {
+     "gold": 100,
+     "iron": 50
+    },
+    "UpgradeUnitsSpeed2": {
+     "gold": 175,
+     "iron": 75
+    },
+    "WorkereHP": {
+     "gold": 150
+    },
+    "binocularvision": {
+     "gold": 125
+    }
+   },
+   "units": {
+    "AIBuilding3x3Footprint": {
+     "wood": 50
+    },
+    "AIBuilding3x3Footprint2": {
+     "wood": 50
+    },
+    "AIBuilding3x3Footprint22": {
+     "wood": 50
+    },
+    "AIHouseFootprint": {
+     "wood": 50
+    },
+    "AIHouseFootprint2": {
+     "wood": 50
+    },
+    "Archer": {
+     "gold": 60,
+     "iron": 20
+    },
+    "ArcheryRange": {
+     "wood": 150
+    },
+    "Ballista": {
+     "gold": 50,
+     "iron": 75,
+     "wood": 75
+    },
+    "BarracksAoK": {
+     "wood": 150
+    },
+    "BatteringRam": {
+     "iron": 40,
+     "wood": 40
+    },
+    "Blacksmith": {
+     "iron": 200,
+     "wood": 100
+    },
+    "BombardCannon": {
+     "iron": 100,
+     "wood": 150
+    },
+    "BridgePlatformConstruction": {
+     "iron": 100,
+     "wood": 100
+    },
+    "Castle": {
+     "gold": 300,
+     "iron": 300,
+     "wood": 300
+    },
+    "Catapult": {
+     "gold": 100,
+     "iron": 20,
+     "wood": 40
+    },
+    "Crossbowman": {
+     "gold": 40,
+     "iron": 10,
+     "wood": 30
+    },
+    "Farm": {
+     "wood": 50
+    },
+    "FletchersWorkshop": {
+     "gold": 100,
+     "iron": 100,
+     "wood": 100
+    },
+    "GateClosedHorizontal": {
+     "iron": 40,
+     "wood": 40
+    },
+    "GateClosedVertical": {
+     "iron": 40,
+     "wood": 40
+    },
+    "GateOpenHorizontal": {
+     "iron": 40,
+     "wood": 40
+    },
+    "GateOpenVert": {
+     "iron": 40,
+     "wood": 40
+    },
+    "GuardTower": {
+     "iron": 50,
+     "wood": 100
+    },
+    "Halberdier": {
+     "gold": 50,
+     "iron": 5,
+     "wood": 5
+    },
+    "HandCannoneer": {
+     "gold": 40,
+     "iron": 40,
+     "wood": 20
+    },
+    "Horseman": {
+     "gold": 100,
+     "iron": 20
+    },
+    "House1": {
+     "wood": 100
+    },
+    "House2": {
+     "wood": 100
+    },
+    "House3": {
+     "wood": 100
+    },
+    "House4": {
+     "wood": 100
+    },
+    "House5": {
+     "wood": 100
+    },
+    "Knight": {
+     "gold": 50,
+     "iron": 65
+    },
+    "Longswordsman": {
+     "gold": 50,
+     "iron": 40
+    },
+    "Maceman": {
+     "gold": 50
+    },
+    "MangonelTower": {
+     "gold": 450,
+     "iron": 50,
+     "wood": 50
+    },
+    "Market": {
+     "gold": 200,
+     "wood": 200
+    },
+    "Militia": {
+     "gold": 60
+    },
+    "MountedArcher": {
+     "gold": 30,
+     "iron": 30,
+     "wood": 30
+    },
+    "MountedScout": {
+     "gold": 50,
+     "wood": 35
+    },
+    "Outpost": {
+     "gold": 300,
+     "wood": 50
+    },
+    "Peasant": {
+     "gold": 50
+    },
+    "Peasant2": {
+     "gold": 75
+    },
+    "Peasant3": {
+     "gold": 100
+    },
+    "PeasantTest": {
+     "gold": 50
+    },
+    "Pikeman": {
+     "gold": 50,
+     "wood": 10
+    },
+    "SCVTest": {
+     "gold": 50
+    },
+    "SettlersConvoy": {
+     "gold": 100
+    },
+    "SiegeTowerMobile": {
+     "gold": 50,
+     "iron": 10,
+     "wood": 60
+    },
+    "SiegeTowerSiege": {
+     "gold": 50,
+     "iron": 10,
+     "wood": 60
+    },
+    "SiegeWorkshop": {
+     "iron": 50,
+     "wood": 150
+    },
+    "Skirmisher": {
+     "gold": 50,
+     "wood": 20
+    },
+    "SpawningPoolZombie": {
+     "gold": 250
+    },
+    "Spearman": {
+     "gold": 20,
+     "wood": 35
+    },
+    "Stable": {
+     "iron": 50,
+     "wood": 150
+    },
+    "StartingScout": {
+     "gold": 100,
+     "iron": 10
+    },
+    "Storage": {
+     "wood": 200
+    },
+    "Swordsman": {
+     "gold": 30,
+     "iron": 40
+    },
+    "TownHall": {
+     "iron": 300,
+     "wood": 300
+    },
+    "TrebutchetMobile": {
+     "gold": 100,
+     "wood": 200
+    },
+    "TrebutchetSieged": {
+     "gold": 100,
+     "wood": 200
+    },
+    "TwoHandedSwordsman": {
+     "gold": 50,
+     "iron": 40
+    },
+    "Wall1x1": {
+     "gold": 5,
+     "wood": 2
+    },
+    "WallHorizontal": {
+     "iron": 10,
+     "wood": 10
+    },
+    "WallVertical": {
+     "iron": 10,
+     "wood": 10
+    },
+    "WallWalkable": {
+     "gold": 5,
+     "wood": 2
+    },
+    "WatchTower": {
      "iron": 20
     }
    }
@@ -29840,6 +31211,679 @@
     }
    }
   },
+  "c9632bc43744": {
+   "categories": {
+    "AIBuilding3x3Footprint": "Technology",
+    "AIBuilding3x3Footprint2": "Technology",
+    "AIBuilding3x3Footprint22": "Technology",
+    "AIHouseFootprint": "Economy",
+    "AIHouseFootprint2": "Economy",
+    "Archer": "Army",
+    "ArcheryRange": "Technology",
+    "Ballista": "Army",
+    "BarracksAoK": "Technology",
+    "BatteringRam": "Army",
+    "Blacksmith": "Technology",
+    "BombardCannon": "Army",
+    "BombardTower": "Technology",
+    "BridgePlatformConstruction": "Army",
+    "Castle": "Technology",
+    "Catapult": "Army",
+    "Crossbowman": "Army",
+    "Farm": "Economy",
+    "FletchersWorkshop": "Technology",
+    "GateClosedHorizontal": "Technology",
+    "GateClosedVertical": "Technology",
+    "GuardTower": "Technology",
+    "Halberdier": "Army",
+    "HandCannoneer": "Army",
+    "Horseman": "Army",
+    "House1": "Economy",
+    "House2": "Economy",
+    "House3": "Economy",
+    "House4": "Economy",
+    "House5": "Economy",
+    "Knight": "Army",
+    "Longswordsman": "Army",
+    "Maceman": "Army",
+    "Market": "Technology",
+    "Militia": "Army",
+    "MountedArcher": "Army",
+    "MountedScout": "Army",
+    "Outpost": "Technology",
+    "Peasant": "Economy",
+    "Peasant2": "Economy",
+    "Peasant3": "Economy",
+    "PeasantTest": "Economy",
+    "Pikeman": "Army",
+    "SCVTest": "Economy",
+    "SiegeWorkshop": "Technology",
+    "Skirmisher": "Army",
+    "SpawningPoolZombie": "Technology",
+    "Spearman": "Army",
+    "Stable": "Technology",
+    "StartingScout": "Army",
+    "Storage": "Technology",
+    "Swordsman": "Army",
+    "TownHall": "Technology",
+    "TrebutchetMobile": "Army",
+    "TrebutchetSieged": "Army",
+    "TwoHandedSwordsman": "Army",
+    "Wall1x1": "Economy",
+    "WallHorizontal": "Technology",
+    "WallVertical": "Technology",
+    "WallWalkable": "Economy",
+    "WatchTower": "Technology"
+   },
+   "research": {
+    "AgeIIDarkAge": {
+     "gold": 400
+    },
+    "AgeIIIFeudalAge2": {
+     "iron": 250,
+     "wood": 250
+    },
+    "AgeIVCastleAge": {
+     "gold": 600,
+     "iron": 600,
+     "wood": 600
+    },
+    "AgeVImperialAge": {
+     "gold": 1000,
+     "iron": 1000,
+     "wood": 1000
+    },
+    "BarbedArrows": {
+     "food": 100,
+     "gold": 600,
+     "iron": 200
+    },
+    "BuildingFoundation": {
+     "gold": 300,
+     "iron": 100
+    },
+    "Chainmail": {
+     "food": 100,
+     "gold": 300
+    },
+    "ConscriptionUpgrade": {
+     "gold": 400,
+     "iron": 150
+    },
+    "Crossbows": {
+     "food": 50,
+     "gold": 200,
+     "iron": 50
+    },
+    "FarmingIncrease1": {
+     "gold": 250,
+     "iron": 100
+    },
+    "FarmingIncrease2": {
+     "gold": 500,
+     "iron": 300
+    },
+    "FarmingIncrease3": {
+     "gold": 750,
+     "iron": 500
+    },
+    "FarmingIncrease4": {
+     "gold": 1000,
+     "iron": 750
+    },
+    "Forging": {
+     "food": 75,
+     "gold": 200
+    },
+    "Fortifications1": {
+     "gold": 150,
+     "wood": 100
+    },
+    "Fortifications2": {
+     "gold": 300,
+     "wood": 200
+    },
+    "HorseRiding": {
+     "gold": 400
+    },
+    "HorsemanHunt": {
+     "gold": 250,
+     "iron": 100
+    },
+    "ImprovedGathering2": {
+     "food": 200,
+     "gold": 600,
+     "iron": 400
+    },
+    "ImprovedGatheringGold1": {
+     "gold": 100,
+     "wood": 50
+    },
+    "ImprovedGatheringGold2": {
+     "gold": 150,
+     "wood": 50
+    },
+    "ImprovedGatheringGold3": {
+     "gold": 200,
+     "wood": 125
+    },
+    "ImprovedGatheringIron1": {
+     "gold": 100,
+     "wood": 50
+    },
+    "ImprovedGatheringIron2": {
+     "gold": 150,
+     "wood": 50
+    },
+    "ImprovedGatheringIron3": {
+     "gold": 200,
+     "wood": 150
+    },
+    "ImprovedGatheringWood1": {
+     "gold": 100,
+     "wood": 50
+    },
+    "ImprovedGatheringWood2": {
+     "gold": 150,
+     "wood": 75
+    },
+    "ImprovedGatheringWood3": {
+     "gold": 200,
+     "wood": 150
+    },
+    "ImprovedTools": {
+     "gold": 300,
+     "iron": 100
+    },
+    "IronCasting": {
+     "food": 150,
+     "gold": 350
+    },
+    "IrontopArrows": {
+     "food": 50,
+     "gold": 300,
+     "iron": 100
+    },
+    "LandHandling": {
+     "gold": 150,
+     "iron": 50
+    },
+    "Longbows": {
+     "gold": 150,
+     "iron": 50
+    },
+    "Longswords": {
+     "food": 50,
+     "gold": 300
+    },
+    "MeleeArmorIncrease1": {
+     "gold": 150,
+     "iron": 75
+    },
+    "MeleeArmorIncrease2": {
+     "gold": 250,
+     "iron": 175
+    },
+    "MeleeArmorIncrease3": {
+     "gold": 700,
+     "iron": 275
+    },
+    "MeleeDamageIncrease1": {
+     "food": 250,
+     "gold": 450
+    },
+    "MeleeDamageIncrease2": {
+     "gold": 300,
+     "iron": 200
+    },
+    "MeleeDamageIncrease3": {
+     "gold": 900,
+     "iron": 300
+    },
+    "Platemail": {
+     "food": 200,
+     "gold": 500
+    },
+    "RangerArmorIncrease": {
+     "gold": 300,
+     "wood": 50
+    },
+    "RangerArmorIncrease2": {
+     "gold": 200,
+     "iron": 100
+    },
+    "RangerArmorIncrease3": {
+     "gold": 600,
+     "iron": 175
+    },
+    "RangerDamageIncrease1": {
+     "gold": 200,
+     "iron": 50
+    },
+    "RangerDamageIncrease2": {
+     "gold": 250,
+     "iron": 150
+    },
+    "RangerDamageIncrease3": {
+     "gold": 900,
+     "iron": 250
+    },
+    "ScaleMail": {
+     "food": 50,
+     "gold": 200
+    },
+    "TaxCollection1": {
+     "gold": 400,
+     "wood": 150
+    },
+    "TaxCollection2": {
+     "gold": 400,
+     "wood": 25
+    },
+    "TaxCollection3": {
+     "gold": 450,
+     "wood": 150
+    },
+    "TaxCollection4": {
+     "gold": 1200,
+     "wood": 300
+    },
+    "TownFortifications1": {
+     "food": 50,
+     "gold": 250
+    },
+    "UnlockBallistas": {
+     "gold": 100,
+     "iron": 100,
+     "wood": 100
+    },
+    "UnlockBombardCannons": {
+     "gold": 700,
+     "iron": 200,
+     "wood": 200
+    },
+    "UnlockHandCannoneer": {
+     "gold": 150,
+     "iron": 100,
+     "wood": 100
+    },
+    "UpgradeArchers": {
+     "gold": 125,
+     "wood": 25
+    },
+    "UpgradeArcherstoArbalests": {
+     "gold": 350,
+     "wood": 150
+    },
+    "UpgradeArcherstoXbows": {
+     "gold": 250,
+     "wood": 100
+    },
+    "UpgradeBatteringRam01": {
+     "gold": 50,
+     "iron": 50,
+     "wood": 50
+    },
+    "UpgradeBatteringRam02": {
+     "gold": 100,
+     "iron": 50,
+     "wood": 100
+    },
+    "UpgradeBuildingCastle": {
+     "gold": 550,
+     "wood": 250
+    },
+    "UpgradeChemistry": {
+     "gold": 600,
+     "iron": 400
+    },
+    "UpgradeKnightsto02": {
+     "gold": 700,
+     "iron": 200
+    },
+    "UpgradeKnightstoCavaliers": {
+     "gold": 400,
+     "iron": 150
+    },
+    "UpgradeMilitia1": {
+     "gold": 150,
+     "wood": 100
+    },
+    "UpgradeMilitia2": {
+     "gold": 150,
+     "wood": 100
+    },
+    "UpgradeMilitia3": {
+     "gold": 300,
+     "iron": 125,
+     "wood": 125
+    },
+    "UpgradeMountedArcher01toCavArcher": {
+     "gold": 250,
+     "wood": 100
+    },
+    "UpgradeMountedArcher02toCavArcher": {
+     "gold": 400,
+     "wood": 150
+    },
+    "UpgradeMountedArcherRNGdmg": {
+     "gold": 125,
+     "wood": 50
+    },
+    "UpgradeMountedScout01toLightCav": {
+     "gold": 100,
+     "iron": 25
+    },
+    "UpgradeMountedScout02toLightCav": {
+     "gold": 250,
+     "iron": 100
+    },
+    "UpgradeSkirmishers1": {
+     "gold": 100,
+     "wood": 25
+    },
+    "UpgradeSkirmishers12": {
+     "gold": 150,
+     "wood": 75
+    },
+    "UpgradeSkirmishers122": {
+     "gold": 250,
+     "wood": 100
+    },
+    "UpgradeSpearman1": {
+     "gold": 50,
+     "wood": 25
+    },
+    "UpgradeSpearman2": {
+     "gold": 100,
+     "wood": 50
+    },
+    "UpgradeSpearman3": {
+     "gold": 200,
+     "wood": 150
+    },
+    "UpgradeSwordsman1": {
+     "gold": 450,
+     "iron": 100
+    },
+    "UpgradeSwordsman2": {
+     "gold": 1000,
+     "iron": 150
+    },
+    "UpgradeUnitsSpeed1": {
+     "gold": 100,
+     "iron": 50
+    },
+    "UpgradeUnitsSpeed2": {
+     "gold": 175,
+     "iron": 75
+    },
+    "WorkereHP": {
+     "gold": 150
+    },
+    "binocularvision": {
+     "gold": 125
+    }
+   },
+   "units": {
+    "AIBuilding3x3Footprint": {
+     "wood": 50
+    },
+    "AIBuilding3x3Footprint2": {
+     "wood": 50
+    },
+    "AIBuilding3x3Footprint22": {
+     "wood": 50
+    },
+    "AIHouseFootprint": {
+     "wood": 50
+    },
+    "AIHouseFootprint2": {
+     "wood": 50
+    },
+    "Archer": {
+     "gold": 30,
+     "wood": 40
+    },
+    "ArcheryRange": {
+     "wood": 150
+    },
+    "Ballista": {
+     "gold": 50,
+     "iron": 75,
+     "wood": 75
+    },
+    "BarracksAoK": {
+     "wood": 150
+    },
+    "BatteringRam": {
+     "wood": 100
+    },
+    "Blacksmith": {
+     "iron": 200,
+     "wood": 100
+    },
+    "BombardCannon": {
+     "iron": 100,
+     "wood": 150
+    },
+    "BombardTower": {
+     "iron": 50,
+     "wood": 100
+    },
+    "BridgePlatformConstruction": {
+     "iron": 200,
+     "wood": 100
+    },
+    "Castle": {
+     "gold": 300,
+     "iron": 300,
+     "wood": 300
+    },
+    "Catapult": {
+     "gold": 75,
+     "wood": 75
+    },
+    "Crossbowman": {
+     "gold": 40,
+     "iron": 10,
+     "wood": 30
+    },
+    "Farm": {
+     "wood": 50
+    },
+    "FletchersWorkshop": {
+     "gold": 100,
+     "iron": 100,
+     "wood": 100
+    },
+    "GateClosedHorizontal": {
+     "iron": 40,
+     "wood": 40
+    },
+    "GateClosedVertical": {
+     "iron": 40,
+     "wood": 40
+    },
+    "GateOpenHorizontal": {
+     "iron": 40,
+     "wood": 40
+    },
+    "GateOpenVert": {
+     "iron": 40,
+     "wood": 40
+    },
+    "GuardTower": {
+     "iron": 50,
+     "wood": 100
+    },
+    "Halberdier": {
+     "gold": 50,
+     "iron": 5,
+     "wood": 5
+    },
+    "HandCannoneer": {
+     "gold": 40,
+     "iron": 40,
+     "wood": 40
+    },
+    "Horseman": {
+     "gold": 100,
+     "iron": 20
+    },
+    "House1": {
+     "wood": 100
+    },
+    "House2": {
+     "wood": 100
+    },
+    "House3": {
+     "wood": 100
+    },
+    "House4": {
+     "wood": 100
+    },
+    "House5": {
+     "wood": 100
+    },
+    "Knight": {
+     "gold": 65,
+     "iron": 50
+    },
+    "Longswordsman": {
+     "gold": 50,
+     "iron": 40
+    },
+    "Maceman": {
+     "gold": 50
+    },
+    "MangonelTower": {
+     "gold": 450,
+     "iron": 50,
+     "wood": 50
+    },
+    "Market": {
+     "gold": 200,
+     "wood": 200
+    },
+    "Militia": {
+     "gold": 60
+    },
+    "MountedArcher": {
+     "gold": 40,
+     "iron": 15,
+     "wood": 40
+    },
+    "MountedScout": {
+     "gold": 50,
+     "wood": 35
+    },
+    "Outpost": {
+     "gold": 300,
+     "wood": 50
+    },
+    "Peasant": {
+     "gold": 50
+    },
+    "Peasant2": {
+     "gold": 75
+    },
+    "Peasant3": {
+     "gold": 100
+    },
+    "PeasantTest": {
+     "gold": 50
+    },
+    "Pikeman": {
+     "gold": 50,
+     "wood": 10
+    },
+    "River1x1BlockPlatformBridge": {
+     "iron": 200,
+     "wood": 100
+    },
+    "SCVTest": {
+     "gold": 50
+    },
+    "SettlersConvoy": {
+     "gold": 100
+    },
+    "SiegeTowerMobile": {
+     "gold": 50,
+     "iron": 10,
+     "wood": 60
+    },
+    "SiegeTowerSiege": {
+     "gold": 50,
+     "iron": 10,
+     "wood": 60
+    },
+    "SiegeWorkshop": {
+     "iron": 50,
+     "wood": 150
+    },
+    "Skirmisher": {
+     "gold": 70
+    },
+    "SpawningPoolZombie": {
+     "gold": 250
+    },
+    "Spearman": {
+     "gold": 10,
+     "wood": 40
+    },
+    "Stable": {
+     "iron": 50,
+     "wood": 150
+    },
+    "StartingScout": {
+     "gold": 100,
+     "iron": 10
+    },
+    "Storage": {
+     "wood": 200
+    },
+    "Swordsman": {
+     "gold": 35,
+     "iron": 35
+    },
+    "TownHall": {
+     "iron": 300,
+     "wood": 300
+    },
+    "TrebutchetMobile": {
+     "gold": 100,
+     "wood": 200
+    },
+    "TrebutchetSieged": {
+     "gold": 100,
+     "wood": 200
+    },
+    "TwoHandedSwordsman": {
+     "gold": 50,
+     "iron": 40
+    },
+    "Wall1x1": {
+     "gold": 5,
+     "wood": 2
+    },
+    "WallHorizontal": {
+     "iron": 10,
+     "wood": 10
+    },
+    "WallVertical": {
+     "iron": 10,
+     "wood": 10
+    },
+    "WallWalkable": {
+     "gold": 5,
+     "wood": 2
+    },
+    "WatchTower": {
+     "iron": 20
+    }
+   }
+  },
   "ccdcc522ce37": {
    "categories": {
     "AIBuilding3x3Footprint": "Technology",
@@ -38624,6 +40668,661 @@
     },
     "odHorseman": {
      "gold": 100,
+     "iron": 20
+    }
+   }
+  },
+  "fd19420a1abc": {
+   "categories": {
+    "AIBuilding3x3Footprint": "Technology",
+    "AIBuilding3x3Footprint2": "Technology",
+    "AIBuilding3x3Footprint22": "Technology",
+    "AIHouseFootprint": "Economy",
+    "AIHouseFootprint2": "Economy",
+    "Archer": "Army",
+    "ArcheryRange": "Technology",
+    "Ballista": "Army",
+    "BarracksAoK": "Technology",
+    "BatteringRam": "Army",
+    "Blacksmith": "Technology",
+    "BombardCannon": "Army",
+    "Castle": "Technology",
+    "Catapult": "Army",
+    "Crossbowman": "Army",
+    "Farm": "Economy",
+    "FletchersWorkshop": "Technology",
+    "GateClosedHorizontal": "Technology",
+    "GateClosedVertical": "Technology",
+    "GuardTower": "Technology",
+    "Halberdier": "Army",
+    "HandCannoneer": "Army",
+    "Horseman": "Army",
+    "House1": "Economy",
+    "House2": "Economy",
+    "House3": "Economy",
+    "House4": "Economy",
+    "House5": "Economy",
+    "Knight": "Army",
+    "Longswordsman": "Army",
+    "Maceman": "Army",
+    "Market": "Technology",
+    "Militia": "Army",
+    "MountedArcher": "Army",
+    "MountedScout": "Army",
+    "Outpost": "Technology",
+    "Peasant": "Economy",
+    "Peasant2": "Economy",
+    "Peasant3": "Economy",
+    "PeasantTest": "Economy",
+    "Pikeman": "Army",
+    "SCVTest": "Economy",
+    "SiegeWorkshop": "Technology",
+    "Skirmisher": "Army",
+    "SpawningPoolZombie": "Technology",
+    "Spearman": "Army",
+    "Stable": "Technology",
+    "StartingScout": "Army",
+    "Storage": "Technology",
+    "Swordsman": "Army",
+    "TownHall": "Technology",
+    "TrebutchetMobile": "Army",
+    "TrebutchetSieged": "Army",
+    "TwoHandedSwordsman": "Army",
+    "Wall1x1": "Economy",
+    "WallHorizontal": "Technology",
+    "WallVertical": "Technology",
+    "WallWalkable": "Economy",
+    "WatchTower": "Technology"
+   },
+   "research": {
+    "AgeIIDarkAge": {
+     "gold": 400
+    },
+    "AgeIIIFeudalAge2": {
+     "iron": 250,
+     "wood": 250
+    },
+    "AgeIVCastleAge": {
+     "gold": 600,
+     "iron": 600,
+     "wood": 600
+    },
+    "AgeVImperialAge": {
+     "gold": 1000,
+     "iron": 1000,
+     "wood": 1000
+    },
+    "BarbedArrows": {
+     "food": 100,
+     "gold": 600,
+     "iron": 200
+    },
+    "BuildingFoundation": {
+     "gold": 300,
+     "iron": 100
+    },
+    "Chainmail": {
+     "food": 100,
+     "gold": 300
+    },
+    "ConscriptionUpgrade": {
+     "gold": 400,
+     "iron": 150
+    },
+    "Crossbows": {
+     "food": 50,
+     "gold": 200,
+     "iron": 50
+    },
+    "FarmingIncrease1": {
+     "gold": 250,
+     "iron": 100
+    },
+    "FarmingIncrease2": {
+     "gold": 500,
+     "iron": 300
+    },
+    "FarmingIncrease3": {
+     "gold": 750,
+     "iron": 500
+    },
+    "FarmingIncrease4": {
+     "gold": 1000,
+     "iron": 750
+    },
+    "Forging": {
+     "food": 75,
+     "gold": 200
+    },
+    "Fortifications1": {
+     "gold": 150,
+     "wood": 100
+    },
+    "Fortifications2": {
+     "gold": 300,
+     "wood": 200
+    },
+    "HorseRiding": {
+     "gold": 400
+    },
+    "HorsemanHunt": {
+     "gold": 250,
+     "iron": 100
+    },
+    "ImprovedGathering2": {
+     "food": 200,
+     "gold": 600,
+     "iron": 400
+    },
+    "ImprovedGatheringGold1": {
+     "gold": 100,
+     "wood": 50
+    },
+    "ImprovedGatheringGold2": {
+     "gold": 150,
+     "wood": 50
+    },
+    "ImprovedGatheringGold3": {
+     "gold": 200,
+     "wood": 125
+    },
+    "ImprovedGatheringIron1": {
+     "gold": 100,
+     "wood": 50
+    },
+    "ImprovedGatheringIron2": {
+     "gold": 150,
+     "wood": 50
+    },
+    "ImprovedGatheringIron3": {
+     "gold": 200,
+     "wood": 150
+    },
+    "ImprovedGatheringWood1": {
+     "gold": 75,
+     "wood": 50
+    },
+    "ImprovedGatheringWood2": {
+     "gold": 150,
+     "wood": 50
+    },
+    "ImprovedGatheringWood3": {
+     "gold": 200,
+     "wood": 150
+    },
+    "ImprovedTools": {
+     "gold": 300,
+     "iron": 100
+    },
+    "IronCasting": {
+     "food": 150,
+     "gold": 350
+    },
+    "IrontopArrows": {
+     "food": 50,
+     "gold": 300,
+     "iron": 100
+    },
+    "LandHandling": {
+     "gold": 150,
+     "iron": 50
+    },
+    "Longbows": {
+     "gold": 150,
+     "iron": 50
+    },
+    "Longswords": {
+     "food": 50,
+     "gold": 300
+    },
+    "MeleeArmorIncrease1": {
+     "gold": 150,
+     "iron": 75
+    },
+    "MeleeArmorIncrease2": {
+     "gold": 250,
+     "iron": 175
+    },
+    "MeleeArmorIncrease3": {
+     "gold": 700,
+     "iron": 275
+    },
+    "MeleeDamageIncrease1": {
+     "food": 250,
+     "gold": 450
+    },
+    "MeleeDamageIncrease2": {
+     "gold": 300,
+     "iron": 200
+    },
+    "MeleeDamageIncrease3": {
+     "gold": 900,
+     "iron": 300
+    },
+    "Platemail": {
+     "food": 200,
+     "gold": 500
+    },
+    "RangerArmorIncrease": {
+     "gold": 300,
+     "wood": 50
+    },
+    "RangerArmorIncrease2": {
+     "gold": 200,
+     "iron": 100
+    },
+    "RangerArmorIncrease3": {
+     "gold": 600,
+     "iron": 175
+    },
+    "RangerDamageIncrease1": {
+     "gold": 200,
+     "iron": 50
+    },
+    "RangerDamageIncrease2": {
+     "gold": 250,
+     "iron": 150
+    },
+    "RangerDamageIncrease3": {
+     "gold": 900,
+     "iron": 250
+    },
+    "ScaleMail": {
+     "food": 50,
+     "gold": 200
+    },
+    "TaxCollection1": {
+     "gold": 400,
+     "wood": 150
+    },
+    "TaxCollection2": {
+     "gold": 400,
+     "wood": 25
+    },
+    "TaxCollection3": {
+     "gold": 450,
+     "wood": 150
+    },
+    "TaxCollection4": {
+     "gold": 1200,
+     "wood": 300
+    },
+    "TownFortifications1": {
+     "food": 50,
+     "gold": 250
+    },
+    "UnlockBallistas": {
+     "gold": 100,
+     "iron": 100,
+     "wood": 100
+    },
+    "UnlockBombardCannons": {
+     "gold": 700,
+     "iron": 200,
+     "wood": 200
+    },
+    "UnlockHandCannoneer": {
+     "gold": 150,
+     "iron": 100,
+     "wood": 100
+    },
+    "UpgradeArchers": {
+     "gold": 125,
+     "wood": 25
+    },
+    "UpgradeArcherstoArbalests": {
+     "gold": 800,
+     "wood": 250
+    },
+    "UpgradeArcherstoXbows": {
+     "gold": 400,
+     "wood": 100
+    },
+    "UpgradeBatteringRam01": {
+     "gold": 50,
+     "iron": 50,
+     "wood": 50
+    },
+    "UpgradeBatteringRam02": {
+     "gold": 100,
+     "iron": 50,
+     "wood": 100
+    },
+    "UpgradeBuildingCastle": {
+     "gold": 700,
+     "wood": 300
+    },
+    "UpgradeKnightsto02": {
+     "gold": 700,
+     "iron": 200
+    },
+    "UpgradeKnightstoCavaliers": {
+     "gold": 300,
+     "iron": 200
+    },
+    "UpgradeMilitia1": {
+     "gold": 75,
+     "iron": 25
+    },
+    "UpgradeMilitia2": {
+     "gold": 125,
+     "iron": 50
+    },
+    "UpgradeMilitia3": {
+     "gold": 350,
+     "iron": 150
+    },
+    "UpgradeMountedArcher01toCavArcher": {
+     "gold": 400,
+     "wood": 100
+    },
+    "UpgradeMountedArcher02toCavArcher": {
+     "gold": 500,
+     "wood": 150
+    },
+    "UpgradeMountedArcherRNGdmg": {
+     "gold": 150,
+     "wood": 75
+    },
+    "UpgradeMountedScout01toLightCav": {
+     "gold": 100,
+     "iron": 25
+    },
+    "UpgradeMountedScout02toLightCav": {
+     "gold": 250,
+     "iron": 100
+    },
+    "UpgradeSkirmishers1": {
+     "gold": 100,
+     "wood": 25
+    },
+    "UpgradeSkirmishers12": {
+     "gold": 150,
+     "wood": 75
+    },
+    "UpgradeSkirmishers122": {
+     "gold": 350,
+     "wood": 100
+    },
+    "UpgradeSpearman1": {
+     "gold": 50,
+     "wood": 25
+    },
+    "UpgradeSpearman2": {
+     "gold": 100,
+     "wood": 50
+    },
+    "UpgradeSpearman3": {
+     "gold": 200,
+     "wood": 150
+    },
+    "UpgradeSwordsman1": {
+     "gold": 450,
+     "iron": 100
+    },
+    "UpgradeSwordsman2": {
+     "gold": 1000,
+     "iron": 150
+    },
+    "UpgradeUnitsSpeed1": {
+     "gold": 100,
+     "iron": 50
+    },
+    "UpgradeUnitsSpeed2": {
+     "gold": 175,
+     "iron": 75
+    },
+    "WorkereHP": {
+     "gold": 150
+    },
+    "binocularvision": {
+     "gold": 125
+    }
+   },
+   "units": {
+    "AIBuilding3x3Footprint": {
+     "wood": 50
+    },
+    "AIBuilding3x3Footprint2": {
+     "wood": 50
+    },
+    "AIBuilding3x3Footprint22": {
+     "wood": 50
+    },
+    "AIHouseFootprint": {
+     "wood": 50
+    },
+    "AIHouseFootprint2": {
+     "wood": 50
+    },
+    "Archer": {
+     "gold": 65,
+     "iron": 15
+    },
+    "ArcheryRange": {
+     "wood": 150
+    },
+    "Ballista": {
+     "gold": 50,
+     "iron": 75,
+     "wood": 75
+    },
+    "BarracksAoK": {
+     "wood": 150
+    },
+    "BatteringRam": {
+     "iron": 40,
+     "wood": 40
+    },
+    "Blacksmith": {
+     "iron": 200,
+     "wood": 100
+    },
+    "BombardCannon": {
+     "iron": 100,
+     "wood": 150
+    },
+    "Castle": {
+     "gold": 300,
+     "iron": 300,
+     "wood": 300
+    },
+    "Catapult": {
+     "gold": 50,
+     "wood": 100
+    },
+    "Crossbowman": {
+     "gold": 40,
+     "iron": 10,
+     "wood": 30
+    },
+    "Farm": {
+     "wood": 50
+    },
+    "FletchersWorkshop": {
+     "gold": 100,
+     "iron": 100,
+     "wood": 100
+    },
+    "GateClosedHorizontal": {
+     "iron": 40,
+     "wood": 40
+    },
+    "GateClosedVertical": {
+     "iron": 40,
+     "wood": 40
+    },
+    "GateOpenHorizontal": {
+     "iron": 40,
+     "wood": 40
+    },
+    "GateOpenVert": {
+     "iron": 40,
+     "wood": 40
+    },
+    "GuardTower": {
+     "iron": 50,
+     "wood": 100
+    },
+    "Halberdier": {
+     "gold": 50,
+     "iron": 5,
+     "wood": 5
+    },
+    "HandCannoneer": {
+     "gold": 40,
+     "iron": 40,
+     "wood": 20
+    },
+    "Horseman": {
+     "gold": 100,
+     "iron": 20
+    },
+    "House1": {
+     "wood": 100
+    },
+    "House2": {
+     "wood": 100
+    },
+    "House3": {
+     "wood": 100
+    },
+    "House4": {
+     "wood": 100
+    },
+    "House5": {
+     "wood": 100
+    },
+    "Knight": {
+     "gold": 50,
+     "iron": 65
+    },
+    "Longswordsman": {
+     "gold": 50,
+     "iron": 40
+    },
+    "Maceman": {
+     "gold": 50
+    },
+    "MangonelTower": {
+     "gold": 450,
+     "iron": 50,
+     "wood": 50
+    },
+    "Market": {
+     "gold": 200,
+     "wood": 200
+    },
+    "Militia": {
+     "gold": 60
+    },
+    "MountedArcher": {
+     "gold": 30,
+     "iron": 30,
+     "wood": 30
+    },
+    "MountedScout": {
+     "gold": 50,
+     "wood": 35
+    },
+    "Outpost": {
+     "gold": 300,
+     "wood": 50
+    },
+    "Peasant": {
+     "gold": 50
+    },
+    "Peasant2": {
+     "gold": 75
+    },
+    "Peasant3": {
+     "gold": 100
+    },
+    "PeasantTest": {
+     "gold": 50
+    },
+    "Pikeman": {
+     "gold": 50,
+     "wood": 10
+    },
+    "SCVTest": {
+     "gold": 50
+    },
+    "SettlersConvoy": {
+     "gold": 100
+    },
+    "SiegeTowerMobile": {
+     "gold": 50,
+     "iron": 10,
+     "wood": 60
+    },
+    "SiegeTowerSiege": {
+     "gold": 50,
+     "iron": 10,
+     "wood": 60
+    },
+    "SiegeWorkshop": {
+     "iron": 50,
+     "wood": 150
+    },
+    "Skirmisher": {
+     "gold": 50,
+     "wood": 20
+    },
+    "SpawningPoolZombie": {
+     "gold": 250
+    },
+    "Spearman": {
+     "gold": 20,
+     "wood": 35
+    },
+    "Stable": {
+     "wood": 175
+    },
+    "StartingScout": {
+     "gold": 100,
+     "iron": 10
+    },
+    "Storage": {
+     "wood": 200
+    },
+    "Swordsman": {
+     "gold": 30,
+     "iron": 40
+    },
+    "TownHall": {
+     "iron": 300,
+     "wood": 300
+    },
+    "TrebutchetMobile": {
+     "gold": 100,
+     "wood": 200
+    },
+    "TrebutchetSieged": {
+     "gold": 100,
+     "wood": 200
+    },
+    "TwoHandedSwordsman": {
+     "gold": 50,
+     "iron": 40
+    },
+    "Wall1x1": {
+     "gold": 5,
+     "wood": 2
+    },
+    "WallHorizontal": {
+     "iron": 10,
+     "wood": 10
+    },
+    "WallVertical": {
+     "iron": 10,
+     "wood": 10
+    },
+    "WallWalkable": {
+     "gold": 5,
+     "wood": 2
+    },
+    "WatchTower": {
      "iron": 20
     }
    }

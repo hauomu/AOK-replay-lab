@@ -2,7 +2,14 @@
 
 History, newest first. About 10 entries; older ones move to `SESSION_HANDOFF_ARCHIVE.md`.
 
-> Last verified: 2026-11-10 by Claude Opus 5.5.
+> Last verified: 2026-12-06 by Claude Opus 5.5.
+
+## 2026-12-06 (SGT) — Claude Code session: SC2 build 98745
+
+- Discord uploads failed with "unsupported SC2 build 98745" (2026-11-22, 2026-12-05). Blizzard released the 98745 decoder on 2026-11-21 SGT; `S2PROTOCOL_REF` bumped to 45b18b8 on `fix/sc2-98745`. Local venv updated to the same commit.
+- Cost tables rebuilt (`scripts/extract_aok_costs.py`): +6 map versions (two Age of Knights builds from 2026-12-04/05, four AoK Legacy), 0 removed, existing prices unchanged; 7 still missing. Age of Knights (161) iron spent: 163,205 with fallback prices vs 121,030 exact.
+- Regression: `outputs/regress_98745.py` re-parsed 279 AoK replays (builds 71061-98745), 0 problems. 118 tests pass.
+- Created `OPEN-DECISIONS.md` (user rule, 2026-12). Strategy-mining work and its continuity notes live on `feat/strategy-mining-v1` (not pushed).
 
 ## 2026-11-10 23:00 (SGT) — Claude Code session: duplicates (PR #19) + defense tracking
 
