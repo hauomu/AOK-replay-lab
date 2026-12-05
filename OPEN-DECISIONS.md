@@ -39,6 +39,14 @@ choosing to work on one item first does not close the others. Closed items move 
    newest known prices of the same map, which can be far off after a patch (35% high for the 98745-era
    Age of Knights). Options: get the map files, or label fallback-priced iron more prominently.
 
+11. **Spending shortfall in some build-98745 games.** With the new exact price tables, priced gold/wood vs
+    the replay's recorded spending has median 0.92 / 0.91 over 8 new-patch games (older versions: 1.00),
+    with an uneven per-player spread (0.57-1.38) in games 157, 159 and 160. Not missing prices (every
+    unit/research is in the table) and not the new script-spawned House2-5 tiers (pricing them overshoots,
+    so they look like free age-up upgrades). Suspected: resources passing between players (tributes/trades),
+    which replays cannot show (TwoDie request A3). Options: investigate further (one unit), or accept and
+    note it in reports. Iron spent in those games may be similarly low. Data: `outputs/validate_spent_98745.csv`.
+
 ## Requests to TwoDie (map side)
 
 10. **Requests A1-A5** in `outputs/aok_remaining_work_and_twodie_requests.md` (iron visible in replays,
