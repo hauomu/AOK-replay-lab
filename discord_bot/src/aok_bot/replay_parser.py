@@ -188,6 +188,28 @@ def _load_s2protocol():
         ) from exc
 
 
+def _record_tribute(summary: ReplaySummary, players: list[PlayerStats], sender: int,
+                    event: dict[str, Any], seconds: int | None) -> None:
+    """Record one SResourceTradeEvent. Resources are SC2 order [minerals, vespene,
+    terrazine, custom] = gold, wood, iron, food; m_recipientId is the 1-based player number."""
+    recipient = int(event.get("m_recipientId") or 0) - 1
+    if not 0 <= recipient < len(players) or recipient == sender:
+        return
+    values = list(event.get("m_resources") or [])[:4]
+    values += [0] * (4 - len(values))
+    amounts = dict(zip(("gold", "wood", "iron", "food"), (int(v or 0) for v in values)))
+    if not any(amounts.values()):
+        return
+    for key, amount in amounts.items():
+        players[sender].resources_sent[key] += amount
+        players[recipient].resources_received[key] += amount
+    a, b = players[sender], players[recipient]
+    summary.tributes.append({
+        "t": seconds, "from": a.name, "to": b.name, **amounts,
+        "to_ally": a.team_id is not None and a.team_id == b.team_id,
+    })
+
+
 def _safe_decode_string(value: Any) -> str | None:
     if value is None:
         return None
@@ -1641,6 +1663,8 @@ def parse_replay(path: Path) -> ReplaySummary:
                         ping_counts[uid] += 1
                     elif event_name == "NNet.Game.SGameUserLeaveEvent":
                         players[uid].leave_time_seconds = secs(loop)
+                    elif event_name == "NNet.Game.SResourceTradeEvent":
+                        _record_tribute(summary, players, uid, event, secs(loop))
         except Exception as exc:
             summary.game_events_complete = False
             summary.warnings.append(f"Could not decode game events: {exc}. Command counts are partial; APM is unavailable.")

@@ -19,6 +19,10 @@ def _resource_dict() -> dict[str, int]:
     return {name: 0 for name in RESOURCE_CHANNELS}
 
 
+def _tribute_dict() -> dict[str, int]:
+    return {"gold": 0, "wood": 0, "iron": 0, "food": 0}
+
+
 @dataclass
 class PlayerStats:
     name: str
@@ -127,6 +131,9 @@ class PlayerStats:
     resource_gathered_estimate: dict[str, int] = field(default_factory=_resource_dict)
     resource_lost_value: dict[str, int] = field(default_factory=_resource_dict)
     resource_samples: int = 0
+    # Exact player-to-player sends from SResourceTradeEvent (gold/wood/iron/food).
+    resources_sent: dict[str, int] = field(default_factory=_tribute_dict)
+    resources_received: dict[str, int] = field(default_factory=_tribute_dict)
 
     # Food is supply: houses raise the cap, units use it, a dead unit frees it,
     # a lost house lowers the cap. Recorded directly (SC2 FoodUsed/FoodMade).
@@ -282,6 +289,8 @@ class ReplaySummary:
     # Notable defense denials (castles/towers, builder kills) and map-control reads.
     defense_events: list[dict[str, Any]] = field(default_factory=list)
     defense_findings: list[str] = field(default_factory=list)
+    # Exact tribute sends: {t, from, to, gold, wood, iron, food, to_ally}.
+    tributes: list[dict[str, Any]] = field(default_factory=list)
     raw_event_counts: dict[str, int] = field(default_factory=dict)
     warnings: list[str] = field(default_factory=list)
     parser_ok: bool = False
@@ -398,6 +407,7 @@ class ReplaySummary:
             "teams": [t.__dict__ for t in self.teams],
             "animal_stats": self.animal_stats.__dict__ if self.animal_stats else None,
             "timeline_snapshots": self.timeline_snapshots,
+            "tributes": self.tributes,
             "raw_event_counts": self.raw_event_counts,
             "warnings": self.warnings,
             "parser_ok": self.parser_ok,
