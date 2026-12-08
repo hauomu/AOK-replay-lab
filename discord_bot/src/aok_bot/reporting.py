@@ -627,7 +627,9 @@ def _defense_markdown(summary: ReplaySummary) -> list[str]:
 
 TRIBUTE_NOTE = (
     "Sends are exact: the replay records every resource send between players. This is the only iron movement "
-    "replays record; iron gathered and banked are not in replays."
+    "replays record; iron gathered and banked are not in replays. Sends are excluded from the gathered estimates "
+    "and gather rates (subtracted for the receiver, added back for the sender). Sends to opponents are marked only when "
+    "the lobby assigned teams."
 )
 TRIBUTE_LIST_CAP = 20
 
@@ -637,22 +639,26 @@ def _tribute_text(t: dict) -> str:
     return ", ".join(parts)
 
 
+def _tribute_name(name: Any) -> str:
+    return discord.utils.escape_markdown(_md_cell(name))
+
+
 def _tribute_markdown(summary: ReplaySummary) -> list[str]:
     if not summary.tributes:
         return []
     lines = ["## Resources sent between players", "", TRIBUTE_NOTE, ""]
+    keys = ("gold", "wood", "iron") + (("food",) if any(t.get("food") for t in summary.tributes) else ())
     rows = []
     for p in summary.players:
         s, r = p.resources_sent, p.resources_received
         if any(s.values()) or any(r.values()):
-            rows.append([p.name] + [f"{int(s.get(k, 0)):,}" for k in ("gold", "wood", "iron")]
-                        + [f"{int(r.get(k, 0)):,}" for k in ("gold", "wood", "iron")])
-    lines.append(_markdown_table(["Player", "Sent gold", "Sent wood", "Sent iron", "Received gold", "Received wood", "Received iron"],
-                                 rows, right=[1, 2, 3, 4, 5, 6]))
+            rows.append([p.name] + [f"{int(s.get(k, 0)):,}" for k in keys] + [f"{int(r.get(k, 0)):,}" for k in keys])
+    headers = ["Player"] + [f"Sent {k}" for k in keys] + [f"Received {k}" for k in keys]
+    lines.append(_markdown_table(headers, rows, right=set(range(1, len(headers)))))
     lines.append("")
     for t in summary.tributes[:TRIBUTE_LIST_CAP]:
-        foe = "" if t.get("to_ally") else " (opponent)"
-        lines.append(f"- {_time_label(t.get('t'))} {t['from']} → {t['to']}{foe}: {_tribute_text(t)}")
+        foe = " (to an opponent)" if t.get("to_ally") is False else ""
+        lines.append(f"- {_time_label(t.get('t'))} {_tribute_name(t['from'])} → {_tribute_name(t['to'])}{foe}: {_tribute_text(t)}")
     extra = len(summary.tributes) - TRIBUTE_LIST_CAP
     if extra > 0:
         lines.append(f"- …and {extra} more")
@@ -670,8 +676,21 @@ def _tribute_embed_lines(summary: ReplaySummary) -> list[str]:
     out = []
     for (src, dst), amounts in ranked:
         parts = [f"{amounts[k]:,} {k}" for k in ("iron", "wood", "gold", "food") if amounts.get(k)]
-        out.append(f"{src} sent {', '.join(parts)} to {dst}"[:130])
+        out.append(f"{_tribute_name(str(src)[:30])} sent {', '.join(parts)} to {_tribute_name(str(dst)[:30])}")
     return out
+
+
+NL = chr(10)
+
+
+def _fit_lines(lines: list[str], limit: int) -> str:
+    """Join whole lines up to limit characters, never cutting mid-line."""
+    kept: list[str] = []
+    for line in lines:
+        if len(NL.join(kept + [line])) > limit:
+            break
+        kept.append(line)
+    return NL.join(kept)
 
 
 def _embed_key_findings(summary: ReplaySummary) -> list[str]:
@@ -1084,7 +1103,7 @@ Trebuchets are shown as **total assets / reached siege mode / died in move mode*
 - PvP K/L counts only deaths caused by a hostile player and excludes animal kills (tracked separately); deaths to allies, map-spawned units and the environment are not PvP losses.
 - Exact age costs and hard prerequisite chains still need AoK map metadata or TwoDie confirmation; inferred relationships are labelled as such.
 - FFA/no-alliance games are split into one analysis side per player; team games still aggregate allied players.
-- Resource gathered/lost totals are score-value estimates; current stockpile is a direct tracker field. Gather rates per minute are derived from the gathered estimate (timeline: trailing 60 s; tables: average while gathering), because AoK leaves SC2's collection-rate field at 0. Starting stock and clear market trades are excluded (trades are listed separately).
+- Resource gathered/lost totals are score-value estimates; current stockpile is a direct tracker field. Gather rates per minute are derived from the gathered estimate (timeline: trailing 60 s; tables: average while gathering), because AoK leaves SC2's collection-rate field at 0. Starting stock, clear market trades and resources sent between players are excluded (trades and sends are listed separately).
 - Iron is shown as `n/a` when Terrazine fields are absent, rather than being silently treated as zero. Iron is SC2's Terrazine resource. Replays do not record its stockpile or income, so the Iron stockpile/rate columns read n/a. Iron sent or received between players is exact (see the resources-sent section). Iron spent is priced from the map version's own costs for trained units, started buildings (cancelled ones refunded) and completed research/age-ups; priced this way, gold and wood match the replay's recorded spending within about 3%.
 - Role and tech-lead labels are heuristic reads based on observed events, timings, resources, units, structures, and combat conversion.
 
@@ -1265,7 +1284,7 @@ def make_match_embed(summary: ReplaySummary) -> discord.Embed:
 
     tribute_lines = _tribute_embed_lines(summary)
     if tribute_lines:
-        embed.add_field(name="Resources sent", value="\n".join(tribute_lines)[:400], inline=False)
+        embed.add_field(name="Resources sent", value=_fit_lines(tribute_lines, 400), inline=False)
 
     if summary.warnings:
         embed.add_field(name="Warnings", value="\n".join(summary.warnings[:3])[:1024], inline=False)
@@ -1469,7 +1488,7 @@ def markdown_report(summary: ReplaySummary, mode: str = "stats") -> str:
         "- PvP K/L counts only deaths caused by a hostile player and excludes animal kills (tracked separately); deaths to allies, map-spawned units and the environment are not PvP losses.",
         "- Exact age costs and hard prerequisite chains still need AoK map metadata or TwoDie confirmation; inferred relationships are labelled as such.",
         "- FFA/no-alliance games are split into one analysis side per player; team games still aggregate allied players.",
-        "- Resource gathered/lost totals are score-value estimates; current stockpile is a direct tracker field. Gather rates per minute are derived from the gathered estimate (timeline: trailing 60 s; tables: average while gathering), because AoK leaves SC2's collection-rate field at 0. Starting stock and clear market trades are excluded (trades are listed separately).",
+        "- Resource gathered/lost totals are score-value estimates; current stockpile is a direct tracker field. Gather rates per minute are derived from the gathered estimate (timeline: trailing 60 s; tables: average while gathering), because AoK leaves SC2's collection-rate field at 0. Starting stock, clear market trades and resources sent between players are excluded (trades and sends are listed separately).",
         "- Iron is shown as `n/a` when Terrazine fields are absent, rather than being silently treated as zero. Iron is SC2's Terrazine resource. Replays do not record its stockpile or income, so the Iron stockpile/rate columns read n/a. Iron sent or received between players is exact (see the resources-sent section). Iron spent is priced from the map version's own costs for trained units, started buildings (cancelled ones refunded) and completed research/age-ups; priced this way, gold and wood match the replay's recorded spending within about 3%.",
         "- Role and tech-lead labels are heuristic reads based on observed events, timings, resources, units, structures, and combat conversion.",
     ])
