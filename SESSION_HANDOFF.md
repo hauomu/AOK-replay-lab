@@ -4,6 +4,12 @@ History, newest first. About 10 entries; older ones move to `SESSION_HANDOFF_ARC
 
 > Last verified: 2026-12-06 by Claude Opus 5.5.
 
+## 2026-12-09 (SGT) — Claude Code session: iron in replays, tribute tracking
+
+- TwoDie enabled Terrazine score tracking; raw scans (`outputs/scan_unknown_fields.py`) show it never reaches replays (stats records hold exactly 39 gold/wood/food fields). Replays DO record player-to-player sends with iron (`SResourceTradeEvent`).
+- Tribute tracking built by Sonnet workers on `feat/tribute-tracking` (24d21e9 + fixes 5ce9268), independently reviewed (no blockers; all 6 findings fixed). 130 tests; 283 AoK replays re-parse with 0 problems. Not pushed.
+- Research on other iron routes: `outputs/iron_routes_research_2026-12-09.md` (OPEN-DECISIONS 13).
+
 ## 2026-12-06 07:00 (SGT) — Claude Code session: PR #22 shipped
 
 - Independent Sonnet review of `fix/sc2-98745`: no blockers; its 4 doc fixes applied. All 9 local build-98745 replays (incl. Age of Knights 162/163 from 2026-12-06) parse with exact prices.

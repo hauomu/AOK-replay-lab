@@ -3,7 +3,7 @@
 Decisions that are the user's to make and are still open. Nothing here is decided until the user says so;
 choosing to work on one item first does not close the others. Closed items move to `DECISIONS.md`.
 
-> Last updated: 2026-12-09 by Claude Opus 5.5.
+> Last updated: 2026-12-09 (evening) by Claude Opus 5.5.
 
 ## Strategy mining (branch `feat/strategy-mining-v1`, not pushed)
 
@@ -49,12 +49,19 @@ choosing to work on one item first does not close the others. Closed items move 
     events made the match worse in 139 of 178 player values (the existing stockpile-jump trade detection
     already absorbs them). Cause still unknown.
 
-12. **Use the replay's resource-send (tribute) events.** Found 2026-12-09: `SResourceTradeEvent` in the game
-    events records every player-to-player send with all four resource slots, iron (Terrazine) included:
-    170 sends in 56 of 282 local AoK replays, recipient = player number (166/170 go to a teammate). The bot
-    ignores them today. Options: show gold/wood/iron sent and received per player (who, when, how much) in
-    reports; replace the stockpile-jump guess for trades with these exact events; feed iron received into
-    the iron picture. This is the only iron flow replays record; it does not give iron gathered or banked.
+12. **Tribute events: what is left.** Tribute tracking is built on `feat/tribute-tracking` (per-player gold/
+    wood/iron sent and received, a report section and embed field; sends removed from the gathered estimate
+    and rates; 171 sends in 57 of 283 AoK replays). Still open: whether to replace the stockpile-jump trade
+    guess entirely with exact events (the branch already stops the guess from misreading sends as trades;
+    in game 160 it had booked a fake 374 gold bought and 214 wood sold), and whether a send to the other
+    lobby team (4 in the corpus) should be shown differently. Ship decision pending (PR + deploy).
+13. **Which iron route to ask TwoDie for.** Research (`outputs/iron_routes_research_2026-12-09.md`):
+    (a) hidden upgrades (`AoKIronGathered`/`AoKIronCurrent`, levels only go up, so "current" needs care),
+    channel confirmed in replays; (b) script-written score values: `PlayerScoreValueSetFromInt` exists
+    and real maps use it; writing iron into an always-zero stats field (e.g. MineralsFriendlyFireTechnology)
+    would put it in every replay stats record, but it is unverified whether replays pick up script-written
+    values; a 10-minute test game settles it. Follow-up draft `outputs/twodie_followup_2026-12-09.md`
+    currently asks for (a) only; bot-side support for either is not built.
 
 ## Requests to TwoDie (map side)
 

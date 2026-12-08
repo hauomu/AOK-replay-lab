@@ -6,6 +6,7 @@ What is left. Prune closed items (record closures in `SESSION_HANDOFF.md`).
 
 ## Open
 
+- **Ship tribute tracking (branch `feat/tribute-tracking`)** — needs user OK for push/PR/merge (0 CI runs) and deploy.
 0. **Re-upload the failed 98745 replays** (2026-11-22 and 2026-12-05 uploads in Discord) now that PR #22 is live.
 1. **Defense + map control (branch `feat/defense-tracking`)** — new `defense.py`: castles, guard towers, watch towers (= outposts), walls, gates, barricades per player: built/standing/lost, denied (destroyed while building / cancelled / unfinished), inferred builder kills and their outcome (resumed + delay, cancelled, destroyed, later push), denial inflicted; defense value standing on the chart; report section + embed field. 117 tests; sample `outputs/defense_test/`. Not pushed; ship needs user OK.
 2. **Stale stored history** — rows from before the fixes keep old durations/results; consider `/aok_reanalyze` or a parser-version column.
