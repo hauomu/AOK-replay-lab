@@ -3,7 +3,7 @@
 Decisions that are the user's to make and are still open. Nothing here is decided until the user says so;
 choosing to work on one item first does not close the others. Closed items move to `DECISIONS.md`.
 
-> Last updated: 2026-12-06 by Claude Opus 5.5.
+> Last updated: 2026-12-09 (evening) by Claude Opus 5.5.
 
 ## Strategy mining (branch `feat/strategy-mining-v1`, not pushed)
 
@@ -45,9 +45,33 @@ choosing to work on one item first does not close the others. Closed items move 
     so they look like free age-up upgrades). Suspected: resources passing between players (tributes/trades),
     which replays cannot show (TwoDie request A3). Options: investigate further (one unit), or accept and
     note it in reports. Iron spent in those games may be similarly low. Data: `outputs/validate_spent_98745.csv`.
+    2026-12-09: tributes are not the cause. Correcting recorded spending for the replay's resource-send
+    events made the match worse in 139 of 178 player values (the existing stockpile-jump trade detection
+    already absorbs them). Cause still unknown.
+
+12. **Tribute events: what is left.** Tribute tracking is built on `feat/tribute-tracking` (per-player gold/
+    wood/iron sent and received, a report section and embed field; sends removed from the gathered estimate
+    and rates; 171 sends in 57 of 283 AoK replays). Still open: whether to replace the stockpile-jump trade
+    guess entirely with exact events (the branch already stops the guess from misreading sends as trades;
+    in game 160 it had booked a fake 374 gold bought and 214 wood sold), and whether a send to the other
+    lobby team (4 in the corpus) should be shown differently. Ship decision pending (PR + deploy).
+13. **Which iron route to ask TwoDie for.** Research (`outputs/iron_routes_research_2026-12-09.md`):
+    (a) hidden upgrades (`AoKIronGathered`/`AoKIronCurrent`, levels only go up, so "current" needs care),
+    channel confirmed in replays; (b) script-written score values: `PlayerScoreValueSetFromInt` exists
+    and real maps use it; writing iron into an always-zero stats field (e.g. MineralsFriendlyFireTechnology)
+    would put it in every replay stats record, but it is unverified whether replays pick up script-written
+    values; a 10-minute test game settles it. Follow-up draft `outputs/twodie_followup_2026-12-09.md`
+    currently asks for (a) only; bot-side support for either is not built.
 
 ## Requests to TwoDie (map side)
 
 11. **Requests A1-A5** in `outputs/aok_remaining_work_and_twodie_requests.md` (iron visible in replays,
     real victory/defeat, trade markers, version marker). Reply draft about Terrazine:
     `outputs/twodie_reply_2026-11-19.md` (user to paste).
+    2026-12-09: TwoDie enabled Terrazine score tracking in the map. Checked Age of Knights (164) and all
+    13 AoK replays from the last 30 days: no Terrazine data reaches replays (the protocol has no Terrazine
+    stat field; no new marker upgrades or units; a raw scan of the self-describing tracker data with s2protocol's
+    skip path hooked (`outputs/scan_unknown_fields.py`) found 0 skipped fields in the 9 replays of the last
+    14 days, and every resource-stats record holds exactly 39 fields, none Terrazine). The hidden-upgrade workaround (A1) is still needed;
+    follow-up draft for the user to send: `outputs/twodie_followup_2026-12-09.md`. Open: whether to add
+    bot-side support for `AoKIronGathered` / `AoKIronCurrent` now or after TwoDie confirms the names.

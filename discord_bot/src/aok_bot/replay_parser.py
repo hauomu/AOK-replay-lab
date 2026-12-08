@@ -188,6 +188,69 @@ def _load_s2protocol():
         ) from exc
 
 
+def _record_tribute(summary: ReplaySummary, players: list[PlayerStats], sender: int,
+                    event: dict[str, Any], seconds: int | None,
+                    raw_teams: list[Any] | None = None,
+                    adjust: dict[int, list[tuple[int, str, int]]] | None = None) -> bool:
+    """Record one SResourceTradeEvent. Resources are SC2 order [minerals, vespene,
+    terrazine, custom] = gold, wood, iron, food; m_recipientId is a player number
+    (mapped like every tracker player id). Returns False when the recipient cannot be matched.
+
+    raw_teams are the lobby team ids before match-mode normalisation: to_ally is
+    True/False only when they distinguish teams, else None (lobby free-for-all).
+    adjust collects (seconds, resource, delta) gathered-estimate corrections per player.
+    """
+    values = list(event.get("m_resources") or [])[:4]
+    values += [0] * (4 - len(values))
+    amounts = dict(zip(("gold", "wood", "iron", "food"), (int(v or 0) for v in values)))
+    if not any(amounts.values()):
+        return True
+    a = players[sender]
+    b = _pid_to_player(players, event.get("m_recipientId"))
+    if b is None:
+        return False
+    if b is a:
+        return True
+    for key, amount in amounts.items():
+        a.resources_sent[key] += amount
+        b.resources_received[key] += amount
+        if adjust is not None and amount:
+            adjust[id(a)].append((seconds or 0, key, amount))
+            adjust[id(b)].append((seconds or 0, key, -amount))
+    to_ally = None
+    if raw_teams is not None and len({t for t in raw_teams if t is not None}) > 1:
+        ta, tb = raw_teams[sender], raw_teams[players.index(b)]
+        to_ally = ta is not None and ta == tb
+    summary.tributes.append({"t": seconds, "from": a.name, "to": b.name, **amounts, "to_ally": to_ally})
+    return True
+
+
+def _remove_tributes(state: dict[str, Any], events: list[tuple[int, str, int]],
+                     sample: dict[str, dict[str, int]], seconds: int | None) -> None:
+    """Take resources sent between players out of the gathered estimate.
+
+    A receiver's stockpile jumps and a sender's drops without any gathering or
+    spending, so each recorded send is applied at its time: received amounts are
+    subtracted and sent amounts added back. Marks the touched resources with
+    "tribute" so market-trade detection ignores that sample.
+    """
+    if seconds is None:
+        return
+    adj = state.setdefault("adj", {})
+    i = state.setdefault("i", 0)
+    new: dict[str, bool] = {}
+    while i < len(events) and events[i][0] <= seconds:
+        _, resource, delta = events[i]
+        adj[resource] = adj.get(resource, 0) + delta
+        new[resource] = True
+        i += 1
+    state["i"] = i
+    for resource, values in sample.items():
+        values["gathered_estimate"] = int(values.get("gathered_estimate", 0) or 0) + adj.get(resource, 0)
+        if new.get(resource):
+            values["tribute"] = 1
+
+
 def _safe_decode_string(value: Any) -> str | None:
     if value is None:
         return None
@@ -683,7 +746,7 @@ def _remove_market_trades(state: dict[str, Any], sample: dict[str, dict[str, int
         cur_delta = {r: now[r][1] - prev[r][1] for r in now if r in prev}
         for bought in gains:
             for sold in gains:
-                if bought == sold:
+                if bought == sold or sample[bought].get("tribute") or sample[sold].get("tribute"):
                     continue
                 d_bought, d_sold = cur_delta[bought], cur_delta[sold]
                 if d_bought < TRADE_MIN_BOUGHT or d_sold > -TRADE_MIN_SOLD:
@@ -1611,7 +1674,11 @@ def parse_replay(path: Path) -> ReplaySummary:
                                        account_id=None if is_computer else _account_handle(p.get("m_toon"))))
         summary.players = players
         summary.game_key = game_key(initdata, [p.account_id for p in players if not p.is_computer])
+        raw_teams = [p.team_id for p in players]  # lobby ids, before normalisation
         _normalize_match_mode(summary)
+        tribute_adjust: dict[int, list[tuple[int, str, int]]] = defaultdict(list)
+        tribute_state: dict[int, dict[str, Any]] = defaultdict(dict)
+        unmatched_sends = 0
 
         # Game events: commands, APM-ish proxy, pings, chat, control groups, leave timings.
         game_event_count = 0
@@ -1641,11 +1708,18 @@ def parse_replay(path: Path) -> ReplaySummary:
                         ping_counts[uid] += 1
                     elif event_name == "NNet.Game.SGameUserLeaveEvent":
                         players[uid].leave_time_seconds = secs(loop)
+                    elif event_name == "NNet.Game.SResourceTradeEvent":
+                        if not _record_tribute(summary, players, uid, event, secs(loop), raw_teams, tribute_adjust):
+                            unmatched_sends += 1
         except Exception as exc:
             summary.game_events_complete = False
             summary.warnings.append(f"Could not decode game events: {exc}. Command counts are partial; APM is unavailable.")
         else:
             summary.game_events_complete = True
+        if unmatched_sends:
+            summary.warnings.append(f"{unmatched_sends} resource sends could not be matched to a player")
+        for events in tribute_adjust.values():
+            events.sort(key=lambda e: e[0])
 
         summary.raw_event_counts["game_events"] = game_event_count
         if max_loop:
@@ -2042,6 +2116,7 @@ def parse_replay(path: Path) -> ReplaySummary:
                         resource_channels_seen.update(seen_channels)
                         resource_fields_seen.update(seen_fields)
                         sample_seconds = secs(event.get("_gameloop"))
+                        _remove_tributes(tribute_state[id(player)], tribute_adjust.get(id(player), []), sample, sample_seconds)
                         _remove_starting_stock(starting_stock[id(player)], sample, sample_seconds)
                         _remove_market_trades(market_state[id(player)], sample)
                         _derive_gather_rates(gather_history[id(player)], sample, sample_seconds)
