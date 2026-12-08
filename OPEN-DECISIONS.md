@@ -45,6 +45,16 @@ choosing to work on one item first does not close the others. Closed items move 
     so they look like free age-up upgrades). Suspected: resources passing between players (tributes/trades),
     which replays cannot show (TwoDie request A3). Options: investigate further (one unit), or accept and
     note it in reports. Iron spent in those games may be similarly low. Data: `outputs/validate_spent_98745.csv`.
+    2026-12-09: tributes are not the cause. Correcting recorded spending for the replay's resource-send
+    events made the match worse in 139 of 178 player values (the existing stockpile-jump trade detection
+    already absorbs them). Cause still unknown.
+
+12. **Use the replay's resource-send (tribute) events.** Found 2026-12-09: `SResourceTradeEvent` in the game
+    events records every player-to-player send with all four resource slots, iron (Terrazine) included:
+    170 sends in 56 of 282 local AoK replays, recipient = player number (166/170 go to a teammate). The bot
+    ignores them today. Options: show gold/wood/iron sent and received per player (who, when, how much) in
+    reports; replace the stockpile-jump guess for trades with these exact events; feed iron received into
+    the iron picture. This is the only iron flow replays record; it does not give iron gathered or banked.
 
 ## Requests to TwoDie (map side)
 
