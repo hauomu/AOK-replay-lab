@@ -3,7 +3,7 @@
 Decisions that are the user's to make and are still open. Nothing here is decided until the user says so;
 choosing to work on one item first does not close the others. Closed items move to `DECISIONS.md`.
 
-> Last updated: 2026-12-06 by Claude Opus 5.5.
+> Last updated: 2026-12-09 by Claude Opus 5.5.
 
 ## Strategy mining (branch `feat/strategy-mining-v1`, not pushed)
 
@@ -51,3 +51,8 @@ choosing to work on one item first does not close the others. Closed items move 
 11. **Requests A1-A5** in `outputs/aok_remaining_work_and_twodie_requests.md` (iron visible in replays,
     real victory/defeat, trade markers, version marker). Reply draft about Terrazine:
     `outputs/twodie_reply_2026-11-19.md` (user to paste).
+    2026-12-09: TwoDie enabled Terrazine score tracking in the map. Checked Age of Knights (164) and all
+    13 AoK replays from the last 30 days: no Terrazine data reaches replays (the protocol has no Terrazine
+    stat field; no new marker upgrades or units). The hidden-upgrade workaround (A1) is still needed;
+    follow-up draft for the user to send: `outputs/twodie_followup_2026-12-09.md`. Open: whether to add
+    bot-side support for `AoKIronGathered` / `AoKIronCurrent` now or after TwoDie confirms the names.
