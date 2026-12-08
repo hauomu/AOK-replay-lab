@@ -53,6 +53,8 @@ choosing to work on one item first does not close the others. Closed items move 
     `outputs/twodie_reply_2026-11-19.md` (user to paste).
     2026-12-09: TwoDie enabled Terrazine score tracking in the map. Checked Age of Knights (164) and all
     13 AoK replays from the last 30 days: no Terrazine data reaches replays (the protocol has no Terrazine
-    stat field; no new marker upgrades or units). The hidden-upgrade workaround (A1) is still needed;
+    stat field; no new marker upgrades or units; a raw scan of the self-describing tracker data with s2protocol's
+    skip path hooked (`outputs/scan_unknown_fields.py`) found 0 skipped fields in the 9 replays of the last
+    14 days, and every resource-stats record holds exactly 39 fields, none Terrazine). The hidden-upgrade workaround (A1) is still needed;
     follow-up draft for the user to send: `outputs/twodie_followup_2026-12-09.md`. Open: whether to add
     bot-side support for `AoKIronGathered` / `AoKIronCurrent` now or after TwoDie confirms the names.
